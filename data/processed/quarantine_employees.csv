@@ -1,0 +1,8 @@
+employee_id,cohort,joining_date,team,shift,employment_status,quarantine_reason
+E196,C4,2026-04-06,Live Streaming,Morning,Active,duplicate employee_id (first record kept)
+E191,C4,2026-04-06,Text & Comments,Night,Active,duplicate employee_id (first record kept)
+E045,C1,2026-01-12,Video Moderation,Evening,Active,duplicate employee_id (first record kept)
+E158,C4,2026-04-06,Text & Comments,Morning,Active,duplicate employee_id (first record kept)
+E090,C2,2026-02-09,Ads Review,Evening,Active,duplicate employee_id (first record kept)
+E017,C1,2026-01-12,Video Moderation,Morning,Active,duplicate employee_id (first record kept)
+E050,C1,2026-01-12,Video Moderation,Night,Active,duplicate employee_id (first record kept)

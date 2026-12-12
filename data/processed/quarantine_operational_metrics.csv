@@ -1,0 +1,34 @@
+metric_id,employee_id,date,tasks_handled,avg_handling_time_sec,tasks_within_sla,quarantine_reason
+O005966,E104,2026-06-15,112,175.2,109,duplicate employee-day
+O005150,E090,2026-04-24,106,202.9,101,duplicate employee-day
+O011495,E199,2026-08-21,148,161.8,144,duplicate employee-day
+O001252,E022,2026-04-17,108,160.7,107,duplicate employee-day
+O000915,E016,2026-05-05,114,161.7,106,duplicate employee-day
+O002958,E052,2026-04-22,107,196.0,103,duplicate employee-day
+O002740,E048,2026-04-15,107,181.7,105,duplicate employee-day
+O005835,E102,2026-05-27,110,196.9,106,duplicate employee-day
+O004061,E071,2026-05-13,98,191.0,92,duplicate employee-day
+O005724,E100,2026-05-05,113,171.5,108,duplicate employee-day
+O006929,E120,2026-07-22,102,178.8,99,duplicate employee-day
+O006712,E117,2026-05-21,118,215.9,113,duplicate employee-day
+O006118,E107,2026-05-07,78,257.3,74,duplicate employee-day
+O004863,E085,2026-05-04,114,185.6,110,duplicate employee-day
+O000380,E007,2026-04-22,109,193.9,105,duplicate employee-day
+O004554,E079,2026-06-25,132,-173.5,130,non-positive handling time
+O001154,E020,2026-05-18,114,-193.2,110,non-positive handling time
+O007924,E138,2026-06-12,108,-194.7,103,non-positive handling time
+O000461,E008,2026-05-22,122,-152.7,120,non-positive handling time
+O010297,E179,2026-07-08,118,-180.2,111,non-positive handling time
+O005131,E089,2026-06-19,100,-177.9,94,non-positive handling time
+O001489,E026,2026-05-01,122,-193.4,118,non-positive handling time
+O003702,E065,2026-04-21,111,-206.3,109,non-positive handling time
+O002280,E040,2026-04-17,116,-209.0,109,non-positive handling time
+O006883,E120,2026-05-14,87,-259.6,85,non-positive handling time
+O007757,E135,2026-06-26,112,176.5,116,tasks_within_sla > tasks_handled
+O006886,E120,2026-05-19,100,224.6,105,tasks_within_sla > tasks_handled
+O003607,E063,2026-05-21,118,177.1,130,tasks_within_sla > tasks_handled
+O006254,E109,2026-06-02,112,202.5,117,tasks_within_sla > tasks_handled
+O002052,E036,2026-04-02,107,208.9,111,tasks_within_sla > tasks_handled
+O001747,E031,2026-03-13,98,243.1,114,tasks_within_sla > tasks_handled
+O003124,E054,2026-06-25,121,166.6,137,tasks_within_sla > tasks_handled
+O008575,E149,2026-06-26,134,207.4,143,tasks_within_sla > tasks_handled

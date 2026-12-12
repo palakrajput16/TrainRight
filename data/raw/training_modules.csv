@@ -1,0 +1,11 @@
+module_id,module_name,category,difficulty
+M01,Platform Fundamentals,Foundations,1
+M02,Content Policy Basics,Policy,2
+M03,Policy Interpretation,Policy,3
+M04,Contextual Understanding,Judgement,5
+M05,Escalation Procedures,Process,3
+M06,Quality Standards,Process,2
+M07,Harmful Content Taxonomy,Policy,3
+M08,Wellbeing and Resilience,Support,1
+M09,Tooling and Workflow Efficiency,Tools,2
+M10,Edge Cases and Ambiguity,Judgement,4

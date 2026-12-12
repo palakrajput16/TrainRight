@@ -1,0 +1,201 @@
+employee_id,cohort,joining_date,team,shift,employment_status
+E001,C1,2026-01-12,Live Streaming,Evening,Active
+E002,C1,2026-01-12,Ads Review,Evening,Active
+E003,C1,2026-01-12,Video Moderation,Night,Active
+E004,C1,2026-01-12,Live Streaming,Night,Active
+E005,C1,2026-01-12,Video Moderation,Evening,Active
+E006,C1,2026-01-12,Text & Comments,Night,Active
+E007,C1,2026-01-12,Live Streaming,Night,Active
+E008,C1,2026-01-12,Text & Comments,Morning,Active
+E009,C1,2026-01-12,Text & Comments,Morning,Active
+E010,C1,2026-01-12,Ads Review,Evening,Active
+E011,C1,2026-01-12,Live Streaming,Morning,Active
+E012,C1,2026-01-12,Ads Review,Night,Active
+E013,C1,2026-01-12,Live Streaming,Morning,Active
+E014,C1,2026-01-12,Text & Comments,Morning,Active
+E015,C1,2026-01-12,Video Moderation,Evening,Active
+E016,C1,2026-01-12,Live Streaming,Night,Active
+E017,C1,2026-01-12,Video Moderation,Morning,Active
+E018,C1,2026-01-12,Text & Comments,Morning,Active
+E019,C1,2026-01-12,Video Moderation,Evening,Active
+E020,C1,2026-01-12,Video Moderation,Evening,Active
+E021,C1,2026-01-12,Text & Comments,Night,Active
+E022,C1,2026-01-12,Live Streaming,Morning,Active
+E023,C1,2026-01-12,Ads Review,Night,Active
+E024,C1,2026-01-12,Text & Comments,Morning,Active
+E025,C1,2026-01-12,Live Streaming,Morning,Active
+E026,C1,2026-01-12,Video Moderation,Morning,Active
+E027,C1,2026-01-12,Live Streaming,Evening,Active
+E028,C1,2026-01-12,Live Streaming,Night,Active
+E029,C1,2026-01-12,Text & Comments,Evening,Active
+E030,C1,2026-01-12,Video Moderation,Morning,Active
+E031,C1,2026-01-12,Live Streaming,Evening,Active
+E032,C1,2026-01-12,Text & Comments,Night,Active
+E033,C1,2026-01-12,Live Streaming,Evening,Active
+E034,C1,2026-01-12,Text & Comments,Morning,Active
+E035,C1,2026-01-12,Video Moderation,Evening,Active
+E036,C1,2026-01-12,Video Moderation,Evening,Active
+E037,C1,2026-01-12,Ads Review,Morning,Active
+E038,C1,2026-01-12,Video Moderation,Morning,Active
+E039,C1,2026-01-12,Video Moderation,Evening,Left
+E040,C1,2026-01-12,Text & Comments,Night,Active
+E041,C1,2026-01-12,Live Streaming,Evening,Active
+E042,C1,2026-01-12,Ads Review,Morning,Active
+E043,C1,2026-01-12,Video Moderation,Morning,Active
+E044,C1,2026-01-12,Live Streaming,Evening,Active
+E045,C1,2026-01-12,Video Moderation,Evening,Active
+E046,C1,2026-01-12,Video Moderation,Evening,Active
+E047,C1,2026-01-12,Text & Comments,Morning,Active
+E048,C1,2026-01-12,Video Moderation,Evening,Active
+E049,C1,2026-01-12,Text & Comments,Morning,Active
+E050,C1,2026-01-12,Video Moderation,Night,Active
+E051,C2,2026-02-09,Ads Review,Evening,Active
+E052,C2,2026-02-09,Video Moderation,Night,Active
+E053,C2,2026-02-09,Live Streaming,Evening,Active
+E054,C2,2026-02-09,Text & Comments,Morning,Active
+E055,C2,2026-02-09,Video Moderation,Night,Active
+E056,C2,2026-02-09,Text & Comments,Morning,Active
+E057,C2,2026-02-09,Video Moderation,Evening,Active
+E058,C2,2026-02-09,Video Moderation,Night,Active
+E059,C2,2026-02-09,Live Streaming,Evening,Active
+E060,C2,2026-02-09,Text & Comments,Evening,Left
+E061,C2,2026-02-09,Text & Comments,Evening,Active
+E062,C2,2026-02-09,Video Moderation,Evening,Active
+E063,C2,2026-02-09,Video Moderation,Evening,Active
+E064,C2,2026-02-09,Video Moderation,Morning,Active
+E065,C2,2026-02-09,Video Moderation,Evening,Active
+E066,C2,2026-02-09,Video Moderation,Night,Active
+E067,C2,2026-02-09,Text & Comments,Morning,Active
+E068,C2,2026-02-09,Text & Comments,Morning,Active
+E069,C2,2026-02-09,Ads Review,Evening,Active
+E070,C2,2026-02-09,Live Streaming,Morning,Active
+E071,C2,2026-02-09,Text & Comments,Evening,Active
+E072,C2,2026-02-09,Ads Review,Evening,Active
+E073,C2,2026-02-09,Text & Comments,Morning,Active
+E074,C2,2026-02-09,Video Moderation,Evening,Active
+E075,C2,2026-02-09,Text & Comments,Morning,Active
+E076,C2,2026-02-09,Ads Review,Night,Active
+E077,C2,2026-02-09,Video Moderation,Evening,Active
+E078,C2,2026-02-09,Video Moderation,Evening,Active
+E079,C2,2026-02-09,Video Moderation,Evening,Active
+E080,C2,2026-02-09,Live Streaming,Night,Active
+E081,C2,2026-02-09,Video Moderation,Night,Active
+E082,C2,2026-02-09,Video Moderation,Morning,Active
+E083,C2,2026-02-09,Text & Comments,Morning,Active
+E084,C2,2026-02-09,Ads Review,Night,Active
+E085,C2,2026-02-09,Video Moderation,Night,Active
+E086,C2,2026-02-09,Video Moderation,Evening,Active
+E087,C2,2026-02-09,Video Moderation,Night,Active
+E088,C2,2026-02-09,Video Moderation,Morning,Active
+E089,C2,2026-02-09,Text & Comments,Night,Active
+E090,C2,2026-02-09,Ads Review,Evening,Active
+E091,C2,2026-02-09,Ads Review,Night,Active
+E092,C2,2026-02-09,Text & Comments,Morning,Active
+E093,C2,2026-02-09,Live Streaming,Evening,Active
+E094,C2,2026-02-09,Text & Comments,Morning,Active
+E095,C2,2026-02-09,Live Streaming,Morning,Left
+E096,C2,2026-02-09,Ads Review,Morning,Active
+E097,C2,2026-02-09,Video Moderation,Night,Active
+E098,C2,2026-02-09,Video Moderation,Morning,Active
+E099,C2,2026-02-09,Text & Comments,Night,Active
+E100,C2,2026-02-09,Video Moderation,Morning,Active
+E101,C3,2026-03-09,Live Streaming,Night,Active
+E102,C3,2026-03-09,Text & Comments,Morning,Active
+E103,C3,2026-03-09,Video Moderation,Morning,Active
+E104,C3,2026-03-09,Video Moderation,Evening,Active
+E105,C3,2026-03-09,Video Moderation,Evening,Active
+E106,C3,2026-03-09,Live Streaming,Evening,Active
+E107,C3,2026-03-09,Video Moderation,Night,Active
+E108,C3,2026-03-09,Live Streaming,Evening,Active
+E109,C3,2026-03-09,Video Moderation,Morning,Active
+E110,C3,2026-03-09,Ads Review,Morning,Active
+E111,C3,2026-03-09,Video Moderation,Evening,Active
+E112,C3,2026-03-09,Live Streaming,Night,Active
+E113,C3,2026-03-09,Video Moderation,Night,Active
+E114,C3,2026-03-09,Video Moderation,Evening,Active
+E115,C3,2026-03-09,Live Streaming,Morning,Active
+E116,C3,2026-03-09,Video Moderation,Evening,Active
+E117,C3,2026-03-09,Ads Review,Evening,Active
+E118,C3,2026-03-09,Ads Review,Night,Active
+E119,C3,2026-03-09,Text & Comments,Night,Active
+E120,C3,2026-03-09,Video Moderation,Morning,Active
+E121,C3,2026-03-09,Ads Review,Night,Active
+E122,C3,2026-03-09,Video Moderation,Evening,Active
+E123,C3,2026-03-09,Live Streaming,Night,Left
+E124,C3,2026-03-09,Live Streaming,Evening,Active
+E125,C3,2026-03-09,Text & Comments,Evening,Active
+E126,C3,2026-03-09,Live Streaming,Night,Active
+E127,C3,2026-03-09,Text & Comments,Morning,Active
+E128,C3,2026-03-09,Video Moderation,Evening,Active
+E129,C3,2026-03-09,Ads Review,Morning,Active
+E130,C3,2026-03-09,Video Moderation,Evening,Active
+E131,C3,2026-03-09,Video Moderation,Night,Active
+E132,C3,2026-03-09,Video Moderation,Morning,Active
+E133,C3,2026-03-09,Ads Review,Morning,Active
+E134,C3,2026-03-09,Video Moderation,Morning,Left
+E135,C3,2026-03-09,Video Moderation,Morning,Active
+E136,C3,2026-03-09,Video Moderation,Morning,Active
+E137,C3,2026-03-09,Video Moderation,Evening,Active
+E138,C3,2026-03-09,Live Streaming,Morning,Active
+E139,C3,2026-03-09,Video Moderation,Evening,Active
+E140,C3,2026-03-09,Ads Review,Night,Active
+E141,C3,2026-03-09,Video Moderation,Morning,Active
+E142,C3,2026-03-09,Video Moderation,Morning,Active
+E143,C3,2026-03-09,Text & Comments,Evening,Active
+E144,C3,2026-03-09,Video Moderation,Morning,Active
+E145,C3,2026-03-09,Text & Comments,Morning,Active
+E146,C3,2026-03-09,Ads Review,Morning,Active
+E147,C3,2026-03-09,Ads Review,Morning,Active
+E148,C3,2026-03-09,Ads Review,Night,Active
+E149,C3,2026-03-09,Ads Review,Night,Left
+E150,C3,2026-03-09,Live Streaming,Evening,Active
+E151,C4,2026-04-06,Live Streaming,Morning,Active
+E152,C4,2026-04-06,Text & Comments,Evening,Active
+E153,C4,2026-04-06,Ads Review,Evening,Active
+E154,C4,2026-04-06,Text & Comments,Evening,Active
+E155,C4,2026-04-06,Video Moderation,Morning,Active
+E156,C4,2026-04-06,Text & Comments,Evening,Active
+E157,C4,2026-04-06,Video Moderation,Morning,Active
+E158,C4,2026-04-06,Text & Comments,Morning,Active
+E159,C4,2026-04-06,Text & Comments,Evening,Active
+E160,C4,2026-04-06,Video Moderation,Night,Active
+E161,C4,2026-04-06,Ads Review,Evening,Active
+E162,C4,2026-04-06,Video Moderation,Evening,Active
+E163,C4,2026-04-06,Ads Review,Evening,Active
+E164,C4,2026-04-06,Ads Review,Evening,Active
+E165,C4,2026-04-06,Live Streaming,Morning,Active
+E166,C4,2026-04-06,Live Streaming,Morning,Active
+E167,C4,2026-04-06,Live Streaming,Night,Active
+E168,C4,2026-04-06,Video Moderation,Evening,Active
+E169,C4,2026-04-06,Video Moderation,Evening,Active
+E170,C4,2026-04-06,Video Moderation,Night,Active
+E171,C4,2026-04-06,Video Moderation,Night,Active
+E172,C4,2026-04-06,Ads Review,Evening,Active
+E173,C4,2026-04-06,Live Streaming,Night,Active
+E174,C4,2026-04-06,Ads Review,Morning,Active
+E175,C4,2026-04-06,Text & Comments,Morning,Active
+E176,C4,2026-04-06,Live Streaming,Morning,Active
+E177,C4,2026-04-06,Text & Comments,Evening,Active
+E178,C4,2026-04-06,Text & Comments,Evening,Active
+E179,C4,2026-04-06,Live Streaming,Night,Active
+E180,C4,2026-04-06,Text & Comments,Evening,Active
+E181,C4,2026-04-06,Ads Review,Morning,Active
+E182,C4,2026-04-06,Video Moderation,Morning,Active
+E183,C4,2026-04-06,Live Streaming,Evening,Active
+E184,C4,2026-04-06,Live Streaming,Evening,Active
+E185,C4,2026-04-06,Video Moderation,Night,Active
+E186,C4,2026-04-06,Live Streaming,Morning,Active
+E187,C4,2026-04-06,Text & Comments,Morning,Active
+E188,C4,2026-04-06,Video Moderation,Morning,Active
+E189,C4,2026-04-06,Ads Review,Evening,Active
+E190,C4,2026-04-06,Text & Comments,Evening,Active
+E191,C4,2026-04-06,Text & Comments,Night,Active
+E192,C4,2026-04-06,Live Streaming,Evening,Active
+E193,C4,2026-04-06,Text & Comments,Night,Active
+E194,C4,2026-04-06,Live Streaming,Night,Active
+E195,C4,2026-04-06,Video Moderation,Night,Active
+E196,C4,2026-04-06,Live Streaming,Morning,Active
+E197,C4,2026-04-06,Text & Comments,Evening,Active
+E198,C4,2026-04-06,Video Moderation,Evening,Active
+E199,C4,2026-04-06,Ads Review,Morning,Active
+E200,C4,2026-04-06,Text & Comments,Evening,Active

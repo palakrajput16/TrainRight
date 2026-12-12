@@ -1,0 +1,5 @@
+cohort,n,pct_proficient,mean_days_reached,median_days_km,never_proficient
+C1,50,52.0,102.31,119.0,24
+C2,50,56.0,97.25,119.0,22
+C3,50,38.0,102.42,,31
+C4,50,60.0,94.73,105.0,20

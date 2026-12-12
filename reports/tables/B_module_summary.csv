@@ -1,0 +1,11 @@
+module_id,module_name,category,difficulty,pre,post,n_post,fail_rate,gain,avg_time,completion_rate,error_share_pct
+M04,Contextual Understanding,Judgement,5,45.79,64.72,192,74.48,18.93,238.18,96.94,31.92
+M10,Edge Cases and Ambiguity,Judgement,4,43.51,69.2,187,54.55,25.69,207.33,95.43,
+M05,Escalation Procedures,Process,3,46.34,74.6,186,27.96,28.26,177.19,94.97,17.68
+M03,Policy Interpretation,Policy,3,48.12,81.6,191,8.38,33.48,182.94,96.43,22.02
+M07,Harmful Content Taxonomy,Policy,3,48.47,82.22,187,10.16,33.75,180.67,96.98,
+M09,Tooling and Workflow Efficiency,Tools,2,51.87,84.77,188,2.66,32.9,153.41,96.98,12.58
+M02,Content Policy Basics,Policy,2,51.83,85.07,186,2.15,33.24,154.79,96.45,
+M06,Quality Standards,Process,2,54.5,87.23,192,1.04,32.73,153.24,97.47,15.8
+M01,Platform Fundamentals,Foundations,1,57.82,89.63,187,1.07,31.81,120.72,95.94,
+M08,Wellbeing and Resilience,Support,1,59.32,90.82,187,1.07,31.5,122.66,97.97,

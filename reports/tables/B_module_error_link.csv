@@ -1,0 +1,6 @@
+error_category,module_id,spearman_rho,p,n
+Context misjudgment,M04,-0.7396,0.0,192
+Policy misapplication,M03,-0.6208,0.0,191
+Wrong escalation,M05,-0.641,0.0,186
+Tool/workflow error,M09,-0.6781,0.0,188
+Standards lapse,M06,-0.5378,0.0,192

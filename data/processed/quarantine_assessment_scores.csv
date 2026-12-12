@@ -1,0 +1,12 @@
+assessment_id,employee_id,module_id,pre_score,post_score,assessment_date,quarantine_reason
+A00983,E100,M01,-1.0,95.3,2026-02-11,pre_score outside 0-100
+A01248,E127,M02,-12.0,85.9,2026-03-13,pre_score outside 0-100
+A01732,E175,M08,-5.0,91.2,2026-05-16,pre_score outside 0-100
+A00618,E063,M02,55.9,110.0,2026-02-12,post_score outside 0-100
+A01168,E119,M02,26.2,950.0,2026-03-13,post_score outside 0-100
+A01559,E158,M05,21.3,107.0,2026-04-30,post_score outside 0-100
+A01751,E177,M07,24.6,118.0,2026-05-06,post_score outside 0-100
+A01834,E186,M01,61.8,101.5,2026-04-08,post_score outside 0-100
+A01841,E186,M08,56.1,120.0,2026-05-14,post_score outside 0-100
+A01893,E191,M10,57.1,104.0,2026-05-19,post_score outside 0-100
+A01974,E200,M01,68.2,135.0,11-Apr-2026,post_score outside 0-100

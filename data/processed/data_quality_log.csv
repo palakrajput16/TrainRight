@@ -1,0 +1,25 @@
+table,issue,rows_affected,action
+employees,Non-ISO date formats in joining_date,48,Parsed with explicit formats to ISO
+employees,Unparseable joining_date,0,Set to missing
+employees,Team label whitespace or case inconsistency,12,Trimmed and mapped to canonical label
+employees,Duplicate employee_id,7,"Kept first record, duplicates quarantined"
+training_records,"Module ID format variants (M4, m04, ' M05')",34,Normalised to M## format
+training_records,Invalid module identifier (cannot be mapped safely),9,Quarantined. Not guessed.
+training_records,Non-ISO date formats in completion_date,384,Parsed to ISO
+training_records,Implausible time_spent_min (>600 min on one module),5,"Set to missing, row kept"
+training_records,Employees with fewer than 10 module records,18,Flagged as incomplete training (no imputation)
+assessment_scores,Missing pre_score,29,Kept as missing. Excluded from paired analysis only
+assessment_scores,Impossible pre_score (above 100 or below 0),3,Value set to missing and original kept in quarantine
+assessment_scores,Missing post_score,91,Kept as missing. Excluded from paired analysis only
+assessment_scores,Impossible post_score (above 100 or below 0),8,Value set to missing and original kept in quarantine
+assessment_scores,Non-ISO date formats,418,Parsed to ISO
+quality_audits,Non-ISO date formats,321,Parsed to ISO
+quality_audits,Duplicate employee-week audit rows,8,"Kept first, duplicates quarantined"
+quality_audits,Missing audited_tasks,5,Quarantined. Accuracy not computable
+quality_audits,correct_decisions greater than audited_tasks,6,Quarantined
+quality_audits,Employee-weeks absent from audit file (missing audits or exits),101,Left as gaps. Not imputed. Proficiency uses eligible weeks only
+operational_metrics,Non-ISO date formats,1715,Parsed to ISO
+operational_metrics,Duplicate employee-day rows,15,"Kept first, duplicates quarantined"
+operational_metrics,Non-positive avg_handling_time_sec,10,Handling time set to missing. Task counts kept
+operational_metrics,tasks_within_sla greater than tasks_handled,8,Quarantined
+training_interventions,Intervention type case inconsistency,12,Mapped to canonical label

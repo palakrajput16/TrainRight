@@ -1,0 +1,39 @@
+{
+  "employees": {
+    "duplicate_rows": 7,
+    "mixed_date_format_rows": 46,
+    "team_whitespace_case_rows": 10
+  },
+  "training_records": {
+    "fixable_module_id_format": 34,
+    "invalid_module_id": 9,
+    "implausible_time_spent": 5,
+    "mixed_date_format_rows": 390,
+    "rows_removed_incomplete_training": 16,
+    "employees_with_incomplete_training": 9
+  },
+  "assessment_scores": {
+    "missing_post_added": 39,
+    "missing_pre_added": 29,
+    "scores_above_100": 8,
+    "negative_scores": 3,
+    "mixed_date_format_rows": 418
+  },
+  "quality_audits": {
+    "audit_weeks_missing": 71,
+    "correct_gt_audited": 6,
+    "null_audited_tasks": 5,
+    "duplicate_rows": 8,
+    "mixed_date_format_rows": 319
+  },
+  "operational_metrics": {
+    "negative_handling_time": 10,
+    "sla_tasks_gt_tasks": 8,
+    "duplicate_rows": 15,
+    "mixed_date_format_rows": 1712
+  },
+  "training_interventions": {
+    "type_case_inconsistency": 12,
+    "mixed_date_format_rows": 26
+  }
+}

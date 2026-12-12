@@ -1,0 +1,10 @@
+employee_id,module_id,completion_date,time_spent_min,status,quarantine_reason
+E001,MX1,2026-01-29,248.0,Completed,module_id not in training_modules after normalisation
+E024,M99,2026-01-22,231.0,Completed,module_id not in training_modules after normalisation
+E075,M11,2026-02-13,126.0,Completed,module_id not in training_modules after normalisation
+E113,M99,23/04/2026,222.0,Completed,module_id not in training_modules after normalisation
+E128,M11,2026-04-14,98.0,Completed,module_id not in training_modules after normalisation
+E151,M11,,134.0,In Progress,module_id not in training_modules after normalisation
+E164,M11,2026-04-06,169.0,Completed,module_id not in training_modules after normalisation
+E167,M11,2026-05-21,214.0,Completed,module_id not in training_modules after normalisation
+E188,MX1,19-May-2026,196.0,Completed,module_id not in training_modules after normalisation

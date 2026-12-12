@@ -1,0 +1,9 @@
+# Everything: rebuild the Excel MIS, PDFs, deck and notebooks, and run the tests
+-r requirements.txt
+reportlab>=4.0
+python-pptx>=1.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
+pytest>=8.0
+duckdb>=1.0   # optional: test database/*.sql without PostgreSQL

@@ -1,0 +1,102 @@
+intervention_id,employee_id,intervention_type,intervention_date,reason,trigger_week,trigger_accuracy,follow_up_date,follow_up_completed
+I0001,E005,Scenario Workshop,2026-04-19,Recurring context misjudgment,6,80.0,2026-05-03,Yes
+I0002,E006,Scenario Workshop,2026-04-06,Tool and workflow errors,4,80.4,2026-04-20,Yes
+I0003,E009,Policy Refresher,2026-03-30,Recurring context misjudgment,3,77.8,2026-04-13,No
+I0004,E011,1:1 Coaching,2026-04-18,Incorrect escalation decisions,6,79.5,2026-05-02,Yes
+I0005,E012,Scenario Workshop,2026-04-06,Recurring context misjudgment,4,70.5,2026-04-20,Yes
+I0006,E012,1:1 Coaching,2026-04-27,Recurring context misjudgment,7,77.8,2026-05-11,Yes
+I0007,E014,1:1 Coaching,2026-03-28,Tool and workflow errors,3,78.2,2026-04-11,Yes
+I0008,E018,1:1 Coaching,2026-04-04,Recurring context misjudgment,4,80.4,2026-04-18,No
+I0009,E019,Scenario Workshop,2026-04-05,Incorrect escalation decisions,4,80.0,2026-04-19,Yes
+I0010,E023,Policy Refresher,2026-03-28,Incorrect escalation decisions,3,80.0,2026-04-11,Yes
+I0011,E024,1:1 Coaching,2026-03-28,Recurring policy misapplication,3,75.7,2026-04-11,Yes
+I0012,E025,Scenario Workshop,2026-03-28,Recurring context misjudgment,3,76.9,2026-04-11,No
+I0013,E026,Policy Refresher,2026-04-04,Recurring context misjudgment,4,81.1,2026-04-18,Yes
+I0014,E028,Scenario Workshop,2026-04-20,Tool and workflow errors,6,81.1,2026-05-04,Yes
+I0015,E034,Policy Refresher,2026-04-11,Recurring policy misapplication,5,75.0,2026-04-25,Yes
+I0016,E036,1:1 Coaching,2026-03-29,Incorrect escalation decisions,3,66.7,2026-04-12,No
+I0017,E037,1:1 Coaching,2026-04-12,Recurring context misjudgment,5,77.4,2026-04-26,Yes
+I0018,E037,Microlearning,2026-05-04,Recurring context misjudgment,8,81.8,2026-05-18,Yes
+I0019,E040,Microlearning,2026-03-30,Recurring policy misapplication,3,73.0,2026-04-13,Yes
+I0020,E041,1:1 Coaching,2026-04-20,Recurring context misjudgment,6,80.8,2026-05-04,Yes
+I0021,E043,Policy Refresher,2026-05-03,Recurring context misjudgment,8,81.6,2026-05-17,Yes
+I0022,E045,1:1 Coaching,2026-04-06,Recurring context misjudgment,4,80.0,2026-04-20,Yes
+I0023,E048,Microlearning,2026-05-03,Recurring context misjudgment,8,74.4,2026-05-17,No
+I0024,E050,Scenario Workshop,2026-04-05,Tool and workflow errors,4,81.0,2026-04-19,Yes
+I0025,E051,1:1 Coaching,2026-04-27,Recurring context misjudgment,3,77.1,2026-05-11,Yes
+I0026,E052,1:1 Coaching,2026-05-02,Quality standard lapses,4,79.5,2026-05-16,Yes
+I0027,E053,Scenario Workshop,2026-05-17,Recurring context misjudgment,6,74.4,2026-05-31,Yes
+I0028,E057,Policy Refresher,2026-06-01,Recurring context misjudgment,8,81.6,2026-06-15,No
+I0029,E059,1:1 Coaching,2026-05-02,Recurring context misjudgment,4,73.5,2026-05-16,Yes
+I0030,E065,1:1 Coaching,2026-05-23,Recurring policy misapplication,7,79.5,2026-06-06,Yes
+I0031,E066,1:1 Coaching,2026-04-25,Recurring context misjudgment,3,77.6,2026-05-09,Yes
+I0032,E075,Policy Refresher,2026-04-27,Incorrect escalation decisions,3,78.4,2026-05-11,Yes
+I0033,E076,Policy Refresher,2026-04-26,Recurring context misjudgment,3,76.9,2026-05-10,Yes
+I0034,E076,Microlearning,2026-06-06,Incorrect escalation decisions,9,78.9,2026-06-20,Yes
+I0035,E077,Scenario Workshop,2026-05-11,Recurring context misjudgment,5,78.4,2026-05-25,Yes
+I0036,E078,Scenario Workshop,2026-04-27,Incorrect escalation decisions,3,76.4,2026-05-11,Yes
+I0037,E080,Policy Refresher,2026-05-09,Recurring policy misapplication,5,77.8,2026-05-23,Yes
+I0038,E081,1:1 Coaching,2026-04-26,Quality standard lapses,3,77.6,2026-05-10,Yes
+I0039,E084,Policy Refresher,2026-05-03,Recurring context misjudgment,4,80.4,2026-05-17,Yes
+I0040,E085,Microlearning,2026-05-04,Recurring context misjudgment,4,75.9,2026-05-18,No
+I0041,E087,Policy Refresher,2026-05-04,Recurring policy misapplication,4,79.6,2026-05-18,Yes
+I0042,E092,Microlearning,2026-05-11,Recurring policy misapplication,5,81.8,2026-05-25,Yes
+I0043,E099,Policy Refresher,2026-04-25,Incorrect escalation decisions,3,68.6,2026-05-09,Yes
+I0044,E101,Scenario Workshop,2026-05-24,Recurring context misjudgment,3,63.9,2026-06-07,Yes
+I0045,E101,Scenario Workshop,2026-06-22,Quality standard lapses,7,79.6,2026-07-06,Yes
+I0046,E103,Microlearning,2026-05-23,Recurring context misjudgment,3,78.0,2026-06-06,Yes
+I0047,E105,Policy Refresher,2026-05-31,Recurring context misjudgment,4,80.6,2026-06-14,Yes
+I0048,E106,Scenario Workshop,2026-05-24,Recurring context misjudgment,3,71.4,2026-06-07,No
+I0049,E106,Scenario Workshop,2026-06-28,Recurring policy misapplication,8,80.0,2026-07-12,Yes
+I0050,E107,Scenario Workshop,2026-05-24,Recurring policy misapplication,3,81.4,2026-06-07,Yes
+I0051,E109,Microlearning,2026-05-31,Recurring context misjudgment,4,78.0,2026-06-14,Yes
+I0052,E111,Scenario Workshop,2026-05-30,Quality standard lapses,4,78.2,2026-06-13,Yes
+I0053,E112,Policy Refresher,2026-05-24,Incorrect escalation decisions,3,69.2,2026-06-07,Yes
+I0054,E113,Scenario Workshop,2026-05-25,Recurring context misjudgment,3,61.1,2026-06-08,Yes
+I0055,E114,Policy Refresher,2026-05-23,Recurring context misjudgment,3,80.4,2026-06-06,Yes
+I0056,E115,Scenario Workshop,2026-05-23,Incorrect escalation decisions,3,77.1,2026-06-06,Yes
+I0057,E116,1:1 Coaching,2026-05-25,Recurring context misjudgment,3,71.1,2026-06-08,No
+I0058,E117,1:1 Coaching,2026-05-23,Recurring context misjudgment,3,75.6,2026-06-06,Yes
+I0059,E118,Microlearning,2026-06-07,Recurring context misjudgment,5,64.3,2026-06-21,Yes
+I0060,E119,1:1 Coaching,2026-06-07,Incorrect escalation decisions,5,75.5,2026-06-21,Yes
+I0061,E122,1:1 Coaching,2026-05-31,Recurring context misjudgment,4,79.5,2026-06-14,Yes
+I0062,E123,Policy Refresher,2026-06-06,Incorrect escalation decisions,5,81.6,2026-06-20,Yes
+I0063,E124,1:1 Coaching,2026-05-30,Quality standard lapses,4,81.1,2026-06-13,Yes
+I0064,E126,1:1 Coaching,2026-05-25,Recurring context misjudgment,3,80.0,2026-06-08,Yes
+I0065,E127,Microlearning,2026-05-30,Recurring context misjudgment,4,77.3,2026-06-13,Yes
+I0066,E132,Microlearning,2026-05-30,Recurring context misjudgment,4,75.5,2026-06-13,Yes
+I0067,E133,Scenario Workshop,2026-06-06,Recurring context misjudgment,5,80.6,2026-06-20,Yes
+I0068,E134,Microlearning,2026-07-04,Recurring policy misapplication,9,81.6,2026-07-18,Yes
+I0069,E135,Microlearning,2026-06-15,Recurring policy misapplication,6,69.4,2026-06-29,Yes
+I0070,E136,Scenario Workshop,2026-05-24,Recurring context misjudgment,3,80.0,2026-06-07,Yes
+I0071,E138,Scenario Workshop,2026-06-21,Recurring context misjudgment,7,80.9,2026-07-05,Yes
+I0072,E139,Scenario Workshop,2026-05-25,Recurring context misjudgment,3,77.4,2026-06-08,Yes
+I0073,E140,Microlearning,2026-05-30,Recurring context misjudgment,4,76.0,2026-06-13,Yes
+I0074,E145,Scenario Workshop,2026-07-05,Recurring context misjudgment,9,81.6,2026-07-19,Yes
+I0075,E146,1:1 Coaching,2026-05-31,Recurring policy misapplication,4,75.6,2026-06-14,Yes
+I0076,E147,1:1 Coaching,2026-06-28,Recurring context misjudgment,8,77.1,2026-07-12,Yes
+I0077,E149,Policy Refresher,2026-05-31,Recurring context misjudgment,4,77.3,2026-06-14,Yes
+I0078,E149,1:1 Coaching,2026-06-27,Recurring context misjudgment,8,73.6,2026-07-11,Yes
+I0079,E150,Policy Refresher,2026-06-07,Recurring context misjudgment,5,81.6,2026-06-21,Yes
+I0080,E153,Scenario Workshop,2026-06-20,Recurring context misjudgment,3,78.6,2026-07-04,Yes
+I0081,E153,Scenario Workshop,2026-07-27,Recurring context misjudgment,8,74.3,2026-08-10,Yes
+I0082,E154,Microlearning,2026-07-04,Quality standard lapses,5,80.0,2026-07-18,Yes
+I0083,E155,Scenario Workshop,2026-06-22,Recurring context misjudgment,3,70.4,2026-07-06,Yes
+I0084,E156,Scenario Workshop,2026-06-20,Recurring context misjudgment,3,74.5,2026-07-04,Yes
+I0085,E158,Scenario Workshop,2026-06-21,Recurring context misjudgment,3,81.8,2026-07-05,Yes
+I0086,E160,Microlearning,2026-06-20,Quality standard lapses,3,71.8,2026-07-04,Yes
+I0087,E162,Scenario Workshop,2026-07-11,Incorrect escalation decisions,6,78.0,2026-07-25,Yes
+I0088,E167,Scenario Workshop,2026-06-22,Incorrect escalation decisions,3,75.0,2026-07-06,Yes
+I0089,E169,Scenario Workshop,2026-07-26,Recurring context misjudgment,8,77.4,2026-08-09,Yes
+I0090,E172,Scenario Workshop,2026-06-22,Recurring context misjudgment,3,79.6,2026-07-06,Yes
+I0091,E174,Scenario Workshop,2026-06-28,Recurring policy misapplication,4,74.4,2026-07-12,Yes
+I0092,E175,1:1 Coaching,2026-06-21,Recurring policy misapplication,3,78.4,2026-07-05,Yes
+I0093,E176,Policy Refresher,2026-06-21,Tool and workflow errors,3,79.5,2026-07-05,Yes
+I0094,E182,1:1 Coaching,2026-06-22,Recurring policy misapplication,3,80.0,2026-07-06,Yes
+I0095,E183,1:1 Coaching,2026-06-22,Recurring context misjudgment,3,79.5,2026-07-06,Yes
+I0096,E184,1:1 Coaching,2026-06-20,Recurring context misjudgment,3,76.1,2026-07-04,Yes
+I0097,E185,Scenario Workshop,2026-06-29,Recurring policy misapplication,4,74.4,2026-07-13,No
+I0098,E189,1:1 Coaching,2026-06-27,Incorrect escalation decisions,4,75.0,2026-07-11,Yes
+I0099,E190,Scenario Workshop,2026-06-20,Recurring context misjudgment,3,75.5,2026-07-04,Yes
+I0100,E195,Policy Refresher,2026-07-18,Recurring context misjudgment,7,78.9,2026-08-01,Yes
+I0101,E196,1:1 Coaching,2026-06-22,Recurring context misjudgment,3,80.5,2026-07-06,Yes

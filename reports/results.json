@@ -1,0 +1,638 @@
+{
+  "assumptions": {
+    "acc_threshold": 90.0,
+    "sla_threshold": 95.0,
+    "min_audits": 30,
+    "streak_weeks": 3,
+    "pass_mark": 70.0
+  },
+  "A": {
+    "n_employees": 200,
+    "n_module_pairs": 1856,
+    "pre_mean": 50.58418035714285,
+    "post_mean": 80.92611011904762,
+    "gain_mean": 30.34192976190476,
+    "gain_ci95": [
+      29.881769131282503,
+      30.802090392527013
+    ],
+    "pct_improvement": 59.98304123478846,
+    "shapiro_p_diff": 0.8629307830334714,
+    "ttest_t": 130.02626252121064,
+    "ttest_p": 1.9612102916036962e-194,
+    "wilcoxon_p": 1.4361059590739e-34,
+    "cohens_d_paired": 9.194245196109026,
+    "n_employees_worse_overall": 0,
+    "n_module_pairs_worse": 6,
+    "pct_module_pairs_worse": 0.3232758620689655,
+    "cohort_anova_p": 4.915894860918911e-07,
+    "cohort_kruskal_p": 8.090079353892313e-07,
+    "cohort_table": [
+      {
+        "cohort": "C1",
+        "n": 50,
+        "pre": 49.82,
+        "post": 81.18,
+        "gain": 31.37,
+        "gain_sd": 3.15,
+        "pct_improvement": 62.97
+      },
+      {
+        "cohort": "C2",
+        "n": 50,
+        "pre": 51.88,
+        "post": 82.41,
+        "gain": 30.53,
+        "gain_sd": 3.17,
+        "pct_improvement": 58.84
+      },
+      {
+        "cohort": "C3",
+        "n": 50,
+        "pre": 50.93,
+        "post": 79.13,
+        "gain": 28.2,
+        "gain_sd": 2.73,
+        "pct_improvement": 55.37
+      },
+      {
+        "cohort": "C4",
+        "n": 50,
+        "pre": 49.7,
+        "post": 80.98,
+        "gain": 31.27,
+        "gain_sd": 3.18,
+        "pct_improvement": 62.91
+      }
+    ]
+  },
+  "B": {
+    "module_table": [
+      {
+        "module_id": "M04",
+        "module_name": "Contextual Understanding",
+        "category": "Judgement",
+        "difficulty": 5,
+        "pre": 45.79,
+        "post": 64.72,
+        "n_post": 192,
+        "fail_rate": 74.48,
+        "gain": 18.93,
+        "avg_time": 238.18,
+        "completion_rate": 96.94,
+        "error_share_pct": 31.92
+      },
+      {
+        "module_id": "M10",
+        "module_name": "Edge Cases and Ambiguity",
+        "category": "Judgement",
+        "difficulty": 4,
+        "pre": 43.51,
+        "post": 69.2,
+        "n_post": 187,
+        "fail_rate": 54.55,
+        "gain": 25.69,
+        "avg_time": 207.33,
+        "completion_rate": 95.43,
+        "error_share_pct": NaN
+      },
+      {
+        "module_id": "M05",
+        "module_name": "Escalation Procedures",
+        "category": "Process",
+        "difficulty": 3,
+        "pre": 46.34,
+        "post": 74.6,
+        "n_post": 186,
+        "fail_rate": 27.96,
+        "gain": 28.26,
+        "avg_time": 177.19,
+        "completion_rate": 94.97,
+        "error_share_pct": 17.68
+      },
+      {
+        "module_id": "M03",
+        "module_name": "Policy Interpretation",
+        "category": "Policy",
+        "difficulty": 3,
+        "pre": 48.12,
+        "post": 81.6,
+        "n_post": 191,
+        "fail_rate": 8.38,
+        "gain": 33.48,
+        "avg_time": 182.94,
+        "completion_rate": 96.43,
+        "error_share_pct": 22.02
+      },
+      {
+        "module_id": "M07",
+        "module_name": "Harmful Content Taxonomy",
+        "category": "Policy",
+        "difficulty": 3,
+        "pre": 48.47,
+        "post": 82.22,
+        "n_post": 187,
+        "fail_rate": 10.16,
+        "gain": 33.75,
+        "avg_time": 180.67,
+        "completion_rate": 96.98,
+        "error_share_pct": NaN
+      },
+      {
+        "module_id": "M09",
+        "module_name": "Tooling and Workflow Efficiency",
+        "category": "Tools",
+        "difficulty": 2,
+        "pre": 51.87,
+        "post": 84.77,
+        "n_post": 188,
+        "fail_rate": 2.66,
+        "gain": 32.9,
+        "avg_time": 153.41,
+        "completion_rate": 96.98,
+        "error_share_pct": 12.58
+      },
+      {
+        "module_id": "M02",
+        "module_name": "Content Policy Basics",
+        "category": "Policy",
+        "difficulty": 2,
+        "pre": 51.83,
+        "post": 85.07,
+        "n_post": 186,
+        "fail_rate": 2.15,
+        "gain": 33.24,
+        "avg_time": 154.79,
+        "completion_rate": 96.45,
+        "error_share_pct": NaN
+      },
+      {
+        "module_id": "M06",
+        "module_name": "Quality Standards",
+        "category": "Process",
+        "difficulty": 2,
+        "pre": 54.5,
+        "post": 87.23,
+        "n_post": 192,
+        "fail_rate": 1.04,
+        "gain": 32.73,
+        "avg_time": 153.24,
+        "completion_rate": 97.47,
+        "error_share_pct": 15.8
+      },
+      {
+        "module_id": "M01",
+        "module_name": "Platform Fundamentals",
+        "category": "Foundations",
+        "difficulty": 1,
+        "pre": 57.82,
+        "post": 89.63,
+        "n_post": 187,
+        "fail_rate": 1.07,
+        "gain": 31.81,
+        "avg_time": 120.72,
+        "completion_rate": 95.94,
+        "error_share_pct": NaN
+      },
+      {
+        "module_id": "M08",
+        "module_name": "Wellbeing and Resilience",
+        "category": "Support",
+        "difficulty": 1,
+        "pre": 59.32,
+        "post": 90.82,
+        "n_post": 187,
+        "fail_rate": 1.07,
+        "gain": 31.5,
+        "avg_time": 122.66,
+        "completion_rate": 97.97,
+        "error_share_pct": NaN
+      }
+    ],
+    "lowest_module": "Contextual Understanding",
+    "time_vs_score_spearman_pooled": [
+      -0.542979130708688,
+      7.997525580657002e-143
+    ],
+    "time_vs_score_spearman_within_module": [
+      -0.10394250362819284,
+      7.2191735922373126e-06
+    ],
+    "error_share": [
+      {
+        "err": "err_context",
+        "share": 31.92,
+        "module_id": "M04",
+        "label": "Context misjudgment"
+      },
+      {
+        "err": "err_policy",
+        "share": 22.02,
+        "module_id": "M03",
+        "label": "Policy misapplication"
+      },
+      {
+        "err": "err_escalation",
+        "share": 17.68,
+        "module_id": "M05",
+        "label": "Wrong escalation"
+      },
+      {
+        "err": "err_tool",
+        "share": 12.58,
+        "module_id": "M09",
+        "label": "Tool/workflow error"
+      },
+      {
+        "err": "err_standards",
+        "share": 15.8,
+        "module_id": "M06",
+        "label": "Standards lapse"
+      }
+    ],
+    "module_error_link": [
+      {
+        "error_category": "Context misjudgment",
+        "module_id": "M04",
+        "spearman_rho": -0.7396,
+        "p": 0.0,
+        "n": 192
+      },
+      {
+        "error_category": "Policy misapplication",
+        "module_id": "M03",
+        "spearman_rho": -0.6208,
+        "p": 0.0,
+        "n": 191
+      },
+      {
+        "error_category": "Wrong escalation",
+        "module_id": "M05",
+        "spearman_rho": -0.641,
+        "p": 0.0,
+        "n": 186
+      },
+      {
+        "error_category": "Tool/workflow error",
+        "module_id": "M09",
+        "spearman_rho": -0.6781,
+        "p": 0.0,
+        "n": 188
+      },
+      {
+        "error_category": "Standards lapse",
+        "module_id": "M06",
+        "spearman_rho": -0.5378,
+        "p": 0.0,
+        "n": 192
+      }
+    ],
+    "crosstab": [
+      {
+        "module_id": "M04",
+        "n_low_scorers": 143,
+        "pct_low_with_high_err": 64.33566433566433,
+        "pct_rest_with_high_err": 8.16326530612245,
+        "fisher_p": 2.4608678391557306e-12
+      },
+      {
+        "module_id": "M03",
+        "n_low_scorers": 16,
+        "pct_low_with_high_err": 93.75,
+        "pct_rest_with_high_err": 45.714285714285715,
+        "fisher_p": 0.00015027689252645313
+      },
+      {
+        "module_id": "M05",
+        "n_low_scorers": 52,
+        "pct_low_with_high_err": 82.6923076923077,
+        "pct_rest_with_high_err": 37.3134328358209,
+        "fisher_p": 2.877978063529426e-08
+      },
+      {
+        "module_id": "M09",
+        "n_low_scorers": 5,
+        "pct_low_with_high_err": 100.0,
+        "pct_rest_with_high_err": 48.63387978142077,
+        "fisher_p": 0.05918485330250037
+      },
+      {
+        "module_id": "M06",
+        "n_low_scorers": 2,
+        "pct_low_with_high_err": 100.0,
+        "pct_rest_with_high_err": 49.473684210526315,
+        "fisher_p": 0.4973821989528796
+      }
+    ]
+  },
+  "C": {
+    "n": 200,
+    "pearson_post_vs_acc": [
+      0.693129407874466,
+      5.7388382864428366e-30
+    ],
+    "spearman_post_vs_acc": [
+      0.6888180202912467,
+      1.7853098808984295e-29
+    ],
+    "pearson_post_vs_acc_w1_4": [
+      0.5646270674817632,
+      3.0954821667535787e-18
+    ],
+    "pearson_post_vs_acc_w9_12": [
+      0.49825417081330037,
+      8.057263093349859e-14
+    ],
+    "spearman_pre_vs_acc": [
+      0.5265092948196026,
+      1.1701547048503579e-15
+    ],
+    "ols_post_coef": 0.29624988730507407,
+    "ols_post_p": 3.901772730786336e-09,
+    "ols_post_ci": [
+      0.19764101099077172,
+      0.39485876361937644
+    ],
+    "ols_r2": 0.5483864546392756,
+    "ols_pre_coef": 0.06625137977796025,
+    "ols_pre_p": 0.20590659088379282,
+    "module_informativeness": [
+      {
+        "module_id": "M04",
+        "spearman_rho": 0.5983,
+        "p": 0.0,
+        "n": 192
+      },
+      {
+        "module_id": "M10",
+        "spearman_rho": 0.5817,
+        "p": 0.0,
+        "n": 187
+      },
+      {
+        "module_id": "M03",
+        "spearman_rho": 0.5093,
+        "p": 0.0,
+        "n": 191
+      },
+      {
+        "module_id": "M05",
+        "spearman_rho": 0.5085,
+        "p": 0.0,
+        "n": 186
+      },
+      {
+        "module_id": "M01",
+        "spearman_rho": 0.4918,
+        "p": 0.0,
+        "n": 187
+      },
+      {
+        "module_id": "M08",
+        "spearman_rho": 0.4909,
+        "p": 0.0,
+        "n": 187
+      },
+      {
+        "module_id": "M09",
+        "spearman_rho": 0.4519,
+        "p": 0.0,
+        "n": 188
+      },
+      {
+        "module_id": "M07",
+        "spearman_rho": 0.4442,
+        "p": 0.0,
+        "n": 187
+      },
+      {
+        "module_id": "M06",
+        "spearman_rho": 0.4053,
+        "p": 0.0,
+        "n": 192
+      },
+      {
+        "module_id": "M02",
+        "spearman_rho": 0.3627,
+        "p": 0.0,
+        "n": 186
+      }
+    ],
+    "n_strong_score_weak_quality": 1,
+    "segments": [
+      {
+        "segment": "Strong both",
+        "employees": 78
+      },
+      {
+        "segment": "Weak both",
+        "employees": 78
+      },
+      {
+        "segment": "Strong score, weak quality",
+        "employees": 22
+      },
+      {
+        "segment": "Weak score, strong quality",
+        "employees": 22
+      }
+    ],
+    "weekly_slope_pts_per_week": 1.206443785838231,
+    "weekly_slope_p": 3.1772415473356586e-299,
+    "acc_week1": 78.51764705882353,
+    "acc_week12": 92.64427625354777,
+    "logit_or_per_post_point": 1.1388681737655122,
+    "logit_p": 0.013838752705566537
+  },
+  "D": {
+    "n": 200,
+    "n_proficient": 103,
+    "pct_proficient": 51.5,
+    "km_median_days": 119.0,
+    "mean_days_among_reached": 98.74757281553399,
+    "median_days_among_reached_only": 98.0,
+    "n_never": 97,
+    "n_left_never_proficient": 6,
+    "logrank_chi2": 7.44700886729554,
+    "logrank_p": 0.05893576807589351,
+    "cohort_table": [
+      {
+        "cohort": "C1",
+        "n": 50,
+        "pct_proficient": 52.0,
+        "mean_days_reached": 102.31,
+        "median_days_km": 119.0,
+        "never_proficient": 24
+      },
+      {
+        "cohort": "C2",
+        "n": 50,
+        "pct_proficient": 56.0,
+        "mean_days_reached": 97.25,
+        "median_days_km": 119.0,
+        "never_proficient": 22
+      },
+      {
+        "cohort": "C3",
+        "n": 50,
+        "pct_proficient": 38.0,
+        "mean_days_reached": 102.42,
+        "median_days_km": NaN,
+        "never_proficient": 31
+      },
+      {
+        "cohort": "C4",
+        "n": 50,
+        "pct_proficient": 60.0,
+        "mean_days_reached": 94.73,
+        "median_days_km": 105.0,
+        "never_proficient": 20
+      }
+    ],
+    "cox": [
+      {
+        "term": "post_avg",
+        "hazard_ratio": 1.1061,
+        "p": 0.0028,
+        "ci_lo": 1.0354,
+        "ci_hi": 1.1816
+      },
+      {
+        "term": "pre_avg",
+        "hazard_ratio": 1.0325,
+        "p": 0.3331,
+        "ci_lo": 0.9678,
+        "ci_hi": 1.1015
+      },
+      {
+        "term": "cohort_C2",
+        "hazard_ratio": 0.9609,
+        "p": 0.8869,
+        "ci_lo": 0.5541,
+        "ci_hi": 1.6662
+      },
+      {
+        "term": "cohort_C3",
+        "hazard_ratio": 0.7158,
+        "p": 0.3042,
+        "ci_lo": 0.3783,
+        "ci_hi": 1.3545
+      },
+      {
+        "term": "cohort_C4",
+        "hazard_ratio": 1.449,
+        "p": 0.1789,
+        "ci_lo": 0.8437,
+        "ci_hi": 2.4886
+      },
+      {
+        "term": "team_Live Streaming",
+        "hazard_ratio": 0.6101,
+        "p": 0.1481,
+        "ci_lo": 0.3123,
+        "ci_hi": 1.1918
+      },
+      {
+        "term": "team_Text & Comments",
+        "hazard_ratio": 1.1861,
+        "p": 0.5818,
+        "ci_lo": 0.6462,
+        "ci_hi": 2.177
+      },
+      {
+        "term": "team_Video Moderation",
+        "hazard_ratio": 0.8159,
+        "p": 0.5003,
+        "ci_lo": 0.4515,
+        "ci_hi": 1.4743
+      },
+      {
+        "term": "shift_Morning",
+        "hazard_ratio": 0.9228,
+        "p": 0.7345,
+        "ci_lo": 0.5799,
+        "ci_hi": 1.4684
+      },
+      {
+        "term": "shift_Night",
+        "hazard_ratio": 0.9407,
+        "p": 0.8239,
+        "ci_lo": 0.5491,
+        "ci_hi": 1.6117
+      }
+    ]
+  },
+  "E": {
+    "n_treated": 93,
+    "n_comparison": 27,
+    "treated_pre": 80.0540469142066,
+    "treated_post": 89.98701036344382,
+    "treated_change": 9.932963449237201,
+    "treated_ttest_p": 2.6146226955224187e-34,
+    "treated_wilcoxon_p": 6.994395705553555e-17,
+    "treated_d": 2.0138988545006873,
+    "comparison_pre": 81.58872709855206,
+    "comparison_post": 89.87546501654244,
+    "comparison_change": 8.286737917990393,
+    "comparison_ttest_p": 7.175216856624037e-10,
+    "diff_in_change_welch_p": 0.11254791393367042,
+    "adj_effect_pts": 0.6121002890180911,
+    "adj_effect_p": 0.3928862883042975,
+    "adj_effect_ci": [
+      -0.7920451390262142,
+      2.0162457170623966
+    ],
+    "by_type": [
+      {
+        "type": "1:1 Coaching",
+        "n": 28,
+        "pre": 80.42,
+        "post": 91.68,
+        "change": 11.27,
+        "sd": 3.98
+      },
+      {
+        "type": "Scenario Workshop",
+        "n": 32,
+        "pre": 79.28,
+        "post": 89.77,
+        "change": 10.49,
+        "sd": 5.06
+      },
+      {
+        "type": "Microlearning",
+        "n": 13,
+        "pre": 79.5,
+        "post": 88.11,
+        "change": 8.62,
+        "sd": 4.79
+      },
+      {
+        "type": "Policy Refresher",
+        "n": 20,
+        "pre": 81.14,
+        "post": 89.18,
+        "change": 8.03,
+        "sd": 5.55
+      }
+    ],
+    "kruskal_type_p": 0.10920574174698067,
+    "err_rate_pre": 19.824854620736108,
+    "err_rate_post": 9.999055417444806,
+    "median_weeks_to_improve": 1.0,
+    "pct_improved_within_6w": 100.0,
+    "n_employees_multiple": 7,
+    "n_interventions": 101,
+    "n_employees_intervened": 94
+  },
+  "KPI": {
+    "employees": 200,
+    "module_completion_rate": 96.55696202531645,
+    "employees_all_modules_completed_pct": 65.5,
+    "audit_accuracy_pooled": 88.39700280139198,
+    "sla_pooled": 95.52297525322126,
+    "median_days_to_proficiency_km": 119.0,
+    "pct_proficient": 51.5,
+    "audited_tasks": 103163
+  }
+}

@@ -1,0 +1,20 @@
+audit_id,employee_id,week,audit_date,audited_tasks,correct_decisions,err_context,err_policy,err_escalation,err_tool,err_standards,quarantine_reason
+Q01838,E155,9,2026-07-31,39.0,35,1,0,0,1,2,duplicate employee-week audit
+Q01631,E138,3,2026-05-22,43.0,36,3,3,0,0,1,duplicate employee-week audit
+Q01349,E114,4,2026-05-29,38.0,34,0,2,1,0,1,duplicate employee-week audit
+Q02035,E172,2,2026-06-12,50.0,41,1,2,0,4,2,duplicate employee-week audit
+Q02171,E183,6,2026-07-10,51.0,51,0,0,0,0,0,duplicate employee-week audit
+Q00781,E066,9,2026-06-05,50.0,49,1,0,0,0,0,duplicate employee-week audit
+Q00069,E006,9,2026-05-08,53.0,49,0,0,3,0,1,duplicate employee-week audit
+Q01817,E153,12,2026-08-21,40.0,31,1,2,3,2,1,duplicate employee-week audit
+Q02130,E180,1,2026-06-05,,26,4,1,1,2,3,audited_tasks missing
+Q00454,E038,10,2026-05-15,,48,2,1,0,1,3,audited_tasks missing
+Q02041,E172,8,2026-07-24,,34,1,0,1,2,0,audited_tasks missing
+Q00759,E064,11,2026-06-19,,37,0,0,0,0,1,audited_tasks missing
+Q00694,E059,2,2026-04-17,,35,1,2,1,0,1,audited_tasks missing
+Q00227,E019,11,2026-05-22,46.0,53,0,0,1,0,0,correct_decisions > audited_tasks
+Q00835,E071,3,2026-04-24,54.0,62,0,2,3,1,1,correct_decisions > audited_tasks
+Q01548,E131,1,2026-05-08,38.0,46,2,3,2,2,0,correct_decisions > audited_tasks
+Q00093,E008,9,2026-05-08,45.0,52,1,0,1,1,0,correct_decisions > audited_tasks
+Q00963,E081,11,2026-06-19,36.0,41,0,0,0,0,0,correct_decisions > audited_tasks
+Q00574,E049,2,2026-03-20,38.0,42,3,0,2,0,3,correct_decisions > audited_tasks
