@@ -55,7 +55,6 @@ python -m pytest tests               # 10 tests, should all pass
 python -m streamlit run app\streamlit_app.py   # interactive dashboard in your browser
 ```
 
-Full walkthrough including checks and publishing: [`docs/HOW_TO_RUN_AND_PUBLISH.md`](docs/HOW_TO_RUN_AND_PUBLISH.md). Put the dashboard online for free: [`docs/DEPLOY_STREAMLIT.md`](docs/DEPLOY_STREAMLIT.md).
 
 Rebuild every deliverable (Excel, PDFs, deck, figures, notebooks, this README): `python src/build_all.py`
 
