@@ -5,6 +5,8 @@
 **Does training actually prepare people for the job?**
 A complete, reproducible analytics project: data pipeline, SQL, statistics, Excel MIS, management report and an interactive dashboard.
 
+[![Open the live dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://trainright-palakrajput.streamlit.app/)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Tests](https://img.shields.io/badge/tests-10%20passing-brightgreen) ![Data](https://img.shields.io/badge/data-synthetic-orange) ![Dashboard](https://img.shields.io/badge/dashboard-streamlit-red)
 
 </div>
